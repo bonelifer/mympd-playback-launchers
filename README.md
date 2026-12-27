@@ -4,6 +4,8 @@ Open Pandora, TuneIn, iHeartRadio, SomaFM, and iBroadcast from one row on
 the myMPD Playback page. The script also separates artist and song title
 when TuneIn, iHeartRadio, or SomaFM supplies them in one field.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 Install the service pickers you want to use and their Home tile icons.
 The row shows only installed pickers. For SomaFM and iBroadcast, also
 install their Playback scripts from their respective repositories.
